@@ -39,9 +39,9 @@ interface Project {
 }
 
 const stats = [
-  { number: "10K+", label: "Projects Created" },
-  { number: "50K+", label: "Features Suggested" },
-  { number: "1M+", label: "Community Votes" },
+  { number: "800+", label: "Projects Created" },
+  { number: "120+", label: "Features Suggested" },
+  { number: "1K+", label: "Community Votes" },
   { number: "500+", label: "Teams Building" }
 ]
 

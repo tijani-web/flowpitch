@@ -37,8 +37,8 @@ export const metadata: Metadata = {
     "product planning"
   ],
   icons: {
-    icon: "/Icon.png",
-    apple: "/Icon.png",
+    icon: "/icon.png",
+    apple: "/icon.png",
   },
   authors: [{ name: "FlowPitch Team" }],
   creator: "FlowPitch",

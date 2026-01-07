@@ -102,11 +102,11 @@ function HeroSection({ searchQuery, setSearchQuery }: { searchQuery: string; set
           </div>
           <div className="flex items-center gap-1.5 sm:gap-2">
             <Zap className="w-3 h-3 sm:w-4 sm:h-4 text-yellow-500" />
-            <span>5000+ Features Tracked</span>
+            <span>200+ Features Tracked</span>
           </div>
           <div className="flex items-center gap-1.5 sm:gap-2">
             <Users className="w-3 h-3 sm:w-4 sm:h-4 text-blue-500" />
-            <span>10K+ Community Votes</span>
+            <span>1K+ Community Votes</span>
           </div>
         </div>
       </div>
